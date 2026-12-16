@@ -1,6 +1,6 @@
 //let -> inciar algo que se puede modificar(50 + algo)
 //const -> declaro el valor y ya no se cambian 
-//var -> variable mas insegura y la mas flexible, deja redeclarar(re definir)
+//var -> variable mas insegura y la mas flexible, deja redeclarar(RE DEFINIR)
 //          osea declar denuevo, pepito-> valor y despues pepito-> string
 //          se usa muy poco, rara vez se tiene q utiizar
 
